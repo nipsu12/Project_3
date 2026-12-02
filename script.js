@@ -46,9 +46,8 @@ $(function() {
   });
 });
 
-/**
- * Hakee artistin tiedot ja albumit jQueryn $.when() ja $.getJSON() -metodeilla
- */
+// Hakee artistin tiedot ja albumit jQueryn $.when() ja $.getJSON() -metodeilla
+
 function fetchArtistData(artistName) {
   if (API_KEY === 'PUT_YOUR_API_KEY_HERE' || !API_KEY) {
     showAlert('API-avain puuttuu!', 'Lisää oma Last.fm API-avaimesi script.js-tiedostoon.', 'error');
@@ -88,9 +87,7 @@ function fetchArtistData(artistName) {
     });
 }
 
-/**
- * Tulostaa artistin perustiedot ja animoi kortin näkyviin
- */
+// Tulostaa artistin perustiedot ja animoi kortin näkyviin
 function displayArtistInfo(artist) {
   const bioSnippet = artist.bio && artist.bio.summary 
     ? artist.bio.summary.split('<a href')[0] 
@@ -107,9 +104,7 @@ function displayArtistInfo(artist) {
   $('#artist-info').html(html).fadeIn(500);
 }
 
-/**
- * Luo albumikortit jQuerylla ja animoi ne porrastetusti näkyviin
- */
+// Luo albumikortit jQuerylla ja animoi ne näkyviin
 function displayAlbums(albums) {
   const $container = $('#albums-container');
   $container.empty();
@@ -140,9 +135,7 @@ function displayAlbums(albums) {
   });
 }
 
-/**
- * Hakee kappaleet ja käyttää jQueryn slideToggle()-animaatiota listan avaamiseen/sulkemiseen
- */
+// Hakee kappaleet ja käyttää jQueryn slideToggle()-animaatiota listan avaamiseen/sulkemiseen
 function fetchAlbumDetails(artist, album, $targetElement, $btn) {
   // Jos lista on jo ladattu, liu'utetaan se vain auki tai kiinni
   if ($targetElement.children().length > 0) {
@@ -181,9 +174,7 @@ function fetchAlbumDetails(artist, album, $targetElement, $btn) {
     });
 }
 
-/**
- * Piirtää pylväskaavion albumien kuuntelukerroista käyttäen Chart.js-kirjastoa
- */
+// Piirtää pylväskaavion albumien kuuntelukerroista käyttäen Chart.js-kirjastoa
 function renderAlbumsChart(albums) {
   if (!albums || albums.length === 0) return;
 
@@ -234,9 +225,7 @@ function renderAlbumsChart(albums) {
   });
 }
 
-/**
- * Näyttää tyylikkään ilmoituksen SweetAlert2-kirjastolla
- */
+// Näyttää tyylikkään ilmoituksen SweetAlert2-kirjastolla
 function showAlert(title, text, icon) {
   Swal.fire({
     title: title,
