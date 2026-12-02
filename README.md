@@ -27,7 +27,7 @@ Esimerkki kuvan lisäämisestä:
 
 - **Julkaistu sovellus:** [GitHub Pages -osoite](https://nipsu12.github.io/Project_3/)
 - **GitHub-repositorio:** [Repositorion osoite](https://github.com/nipsu12/Project_3)
-- **Projektin videoesittely:** [Videon osoite](https://example.com/)
+- **Projektin videoesittely:** [Videon osoite](https://youtu.be/wZXb4vvjI10)
 
 ## Tietoja sovelluksesta
 
